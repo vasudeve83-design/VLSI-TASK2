@@ -1,0 +1,31 @@
+VLSI TASK 02 - VALIDATION EVIDENCE
+==================================
+Method: Independent Python four-state reference evaluation of the supplied truth table.
+Note: No Verilog simulator (Icarus Verilog, Verilator, or Questa) was available in the execution environment.
+Therefore these are reference-model observations, not claimed HDL simulator execution.
+
+SUPPLIED DATASET (16 cases):
+T01: expected=0, observed=0, PASS
+T02: expected=0, observed=0, PASS
+T03: expected=0, observed=0, PASS
+T04: expected=0, observed=0, PASS
+T05: expected=0, observed=0, PASS
+T06: expected=0, observed=0, PASS
+T07: expected=0, observed=0, PASS
+T08: expected=1, observed=1, PASS
+T09: expected=0, observed=0, PASS
+T10: expected=0, observed=0, PASS
+T11: expected=0, observed=0, PASS
+T12: expected=0, observed=0, PASS
+T13: expected=0, observed=0, PASS
+T14: expected=0, observed=0, PASS
+T15: expected=0, observed=0, PASS
+T16: expected=0, observed=0, PASS
+
+REQUIRED EDGE / VALIDATION SCENARIOS:
+V17: Normal input: reset=0, enable=1, input_a=1, input_b=1 | expected=1, observed=1, PASS
+V18: Missing input: reset=0, enable=1, input_a=1, input_b=x | expected=x, observed=x, PASS
+V19: Constraint violation: reset=x (binary-only constraint), enable=1, input_a=1, input_b=1 | expected=x, observed=x, PASS
+
+Reference-model result: {'PASS': 19}
+HDL simulation status: NOT RUN - install Icarus Verilog or another simulator and run the commands in README.md.

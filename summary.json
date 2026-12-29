@@ -1,0 +1,8 @@
+{
+  "supplied_records": 16,
+  "supplied_records_passed": 16,
+  "additional_validation_cases": 3,
+  "additional_cases_passed": 3,
+  "hdl_simulator_executed": false,
+  "note": "Reference-model checks only; HDL testbench supplied for reproducible simulator run."
+}
